@@ -1,9 +1,25 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Games</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<h1 id="dev">Games</h1><p class="muted">Free, fun puzzle games for Android.</p><div id="apps"></div>
-<footer class="muted"><a href="privacy.html">Privacy Policy</a> · Contact: <span id="mail"></span></footer></div>
-<script>
-fetch('site.json').then(r=>r.json()).then(s=>{document.getElementById('dev').textContent=s.developerName+' Games';document.title=s.developerName+' Games';
-document.getElementById('mail').textContent=s.email;document.getElementById('apps').innerHTML=s.apps.map(a=>`<div class="card"><h2>${a.name}</h2>`+
-(a.playUrl?`<a class="btn" href="${a.playUrl}">Get it on Google Play</a>`:`<p class="muted">Coming soon on Google Play</p>`)+`</div>`).join('')});
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Arrow Escape</title>
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.65 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:24px}
+h1{line-height:1.25}
+h2{font-size:1.15rem;margin-top:2rem}
+</style>
+</head>
+<body>
+<h1>Arrow Escape: Privacy Policy</h1>
+<h2>Privacy Policy</h2>
+<p> <strong>Data Collection:</strong> Arrow Escape does <em>not</em> collect, sell, or share your name, email, phone number, contacts, precise location, camera, or microphone data. </p> <p> <strong>Local Storage Only:</strong> Game progress (levels cleared, stars, coins, streaks, and sound/vibration settings) is stored strictly on your device using local storage. </p> <p> <strong>Permissions:</strong> No dangerous or sensitive device permissions (location, camera, storage, contacts) are requested. Vibration is used solely for optional gameplay haptics when enabled. </p> <p> <strong>Children&rsquo;s Privacy (COPPA):</strong> This game is suitable for all ages and does not knowingly collect personally identifiable information from children under 13. </p> <p> <strong>Third-Party Services & Ads:</strong> Arrow Escape uses Unity Ads (banner, rewarded and interstitial formats) in the Android app. Unity may collect and process device identifiers (such as the advertising ID), IP address and ad interaction data under the Unity Privacy Policy (unity.com/legal/privacy-policy). </p> <p> <strong>Last Updated:</strong> December 2026 </p>
+<h2>Data summary</h2>
+<p>• Data shared with third parties: <strong>Ad data (Unity Ads)</strong></p> <p>• Collected for ads: <strong>Device or advertising ID, ad interactions</strong></p> <p>• Game progress: <strong>Stored on your device only</strong></p> <p>• You can export or permanently delete your game data anytime from the app’s Settings.</p>
+<h2>Your Global Privacy Rights</h2>
+<p> <strong>GDPR (EEA & UK):</strong> Right to access, rectify, export (data portability), restrict, object, and erase your data (&ldquo;Right to be Forgotten&rdquo;). </p> <p> <strong>CCPA / CPRA (California):</strong> Right to know what data is stored, right to delete, and right to opt out of the sharing of personal information for cross-context behavioral advertising, including through Unity Ads. </p> <p> <strong>DPDP Act (India):</strong> As a Data Principal, you have the right to access, correct, withdraw consent, and erase stored data or raise a grievance via the support contact listed on our Google Play Store page. </p> <p> <strong>Ads & Consent:</strong> Ads are served by Unity Ads, which may use your advertising ID. You can reset or delete that ID in your Android settings. </p>
+<h2>Contact</h2>
+<p>Developer: [DEVELOPER NAME]<br>Email: [CONTACT EMAIL]</p>
+</body>
+</html>
